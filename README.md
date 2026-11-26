@@ -17,7 +17,7 @@ popeye will use the current context configured in your default .kube/config to c
 $ popeye -A -s cm
 ```
 
-This analysis come from my local training kubernetes cluster. For more details go to [training-kubernetes-admin](training-kubernetes-admin)
+This analysis come from my local training kubernetes cluster. For more details go to [training-kubernetes-admin](https://github.com/masalinas/training-kubernetes-admin)
 
 ![Popeye CLI](images/popeye.png)
 
