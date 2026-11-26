@@ -49,7 +49,6 @@ This audit come from my local training kubernetes cluster. For more details go t
 * *Nota:* En esta salida únicamente se han evaluado recursos de tipo `ConfigMap`.
 ```[cite: 1]
 
-
 ## Links
 
 - [Popeye Portal](https://popeyecli.io/)
