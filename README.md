@@ -50,5 +50,4 @@ This audit come from my local training kubernetes cluster. For more details go t
 ```[cite: 1]
 
 ## Links
-
 - [Popeye Portal](https://popeyecli.io/)
