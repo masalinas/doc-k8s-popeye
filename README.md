@@ -17,13 +17,12 @@ popeye will use the current context configured in your default .kube/config to c
 $ popeye -A -s cm
 ```
 
-This analysis come from my local training kubernetes cluster. For more details go to [training-kubernetes-admin](https://github.com/masalinas/training-kubernetes-admin)
+This audit come from my local training kubernetes cluster. For more details go to [training-kubernetes-admin](https://github.com/masalinas/training-kubernetes-admin)
 
 ![Popeye CLI](images/popeye.png)
 
-Explicación del resultado
 
-# Resumen de auditoría Popeye (Kubernetes)
+## Resumen de la auditoría Popeye (Kubernetes)
 
 * **Fecha del escaneo:** `2026-11-26T15:00:00+01:00`
 * **Puntuación global:** **A (100)**
@@ -54,5 +53,3 @@ Explicación del resultado
 ## Links
 
 - [Popeye Portal](https://popeyecli.io/)
-
-
